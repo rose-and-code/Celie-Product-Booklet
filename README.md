@@ -15,7 +15,17 @@ Celie 的个人产品设计宝典（Agent Skill），沉淀自高频产品实战
 
 ## 安装为全局 Skill
 
+**Antigravity（全局目录 `~/.gemini/config/skills/`）：**
+
 ```bash
 git clone https://github.com/rose-and-code/Celie-Product-Booklet.git ~/Documents/GitHub/Celie-Product-Booklet
+mkdir -p ~/.gemini/config/skills
 ln -s ~/Documents/GitHub/Celie-Product-Booklet ~/.gemini/config/skills/celie-product-booklet
+```
+
+**Gemini CLI（用户级目录 `~/.gemini/skills/`）：**
+
+```bash
+mkdir -p ~/.gemini/skills
+ln -s ~/Documents/GitHub/Celie-Product-Booklet ~/.gemini/skills/celie-product-booklet
 ```
