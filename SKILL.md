@@ -41,6 +41,7 @@ description: >-
 | **模块五** | [05-copywriting-tone-and-i18n.md](./references/05-copywriting-tone-and-i18n.md) | 内外口径隔离、正向灵动语气、判定直白与 CTA 极简去重、分层文案不复述、用户视角引导、双语自适应与分享门面 | 写界面微文案、润色 PRD、做多语言适配、改引导提示 |
 | **模块六** | [06-ai-native-features-and-ugc.md](./references/06-ai-native-features-and-ugc.md) | 场景触发式 AI、多技能意图路由、统一 SOUL 反空洞品控、渐进式轻量记忆与克制触达、轻量 UGC 输入分流与闭环 | 设计 AI 对话/Agent、动态画像、召回触达、UGC 创作流 |
 | **模块七** | [07-anti-patterns-and-correction-ledger.md](./references/07-anti-patterns-and-correction-ledger.md) | 跨项目高频踩坑与纠正反模式对照清单 + 原型与工程交付纪律 | **每次出方案、出 Demo、提审前的强制扫雷自检** |
+| **模块八** | [08-collectible-card-and-editorial-craft.md](./references/08-collectible-card-and-editorial-craft.md) | 过程态与成品藏卡解耦、双引擎拆书矩阵、题卡分工与藏卡文案四不准、五维开放式装帧与字体变奏、单语饱满度与标点呼吸感换行 | 书籍/知识拆卡、金句卡与博物卡设计、海报/文创级排版与双语卡面质检 |
 
 ---
 

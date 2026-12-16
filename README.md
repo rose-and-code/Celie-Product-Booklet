@@ -12,6 +12,7 @@ Celie 的个人产品设计宝典（Agent Skill），沉淀自高频产品实战
 - [references/05-copywriting-tone-and-i18n.md](./references/05-copywriting-tone-and-i18n.md) — 模块五：文案、微文案、情绪语气与双语规范
 - [references/06-ai-native-features-and-ugc.md](./references/06-ai-native-features-and-ugc.md) — 模块六：AI 原生能力、多技能 Agent、记忆与轻量 UGC 设计
 - [references/07-anti-patterns-and-correction-ledger.md](./references/07-anti-patterns-and-correction-ledger.md) — 模块七：高频踩坑与纠正反模式全录（Review 红线清单）
+- [references/08-collectible-card-and-editorial-craft.md](./references/08-collectible-card-and-editorial-craft.md) — 模块八：内容拆卡、高收藏感数字藏卡与开放式排版变奏工艺
 
 ## 安装为全局 Skill
 
